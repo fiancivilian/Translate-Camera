@@ -1,0 +1,13 @@
+live-book-translator/
+├── .github/workflows/build-apk.yml
+├── settings.gradle.kts
+├── build.gradle.kts
+├── gradle.properties
+└── app/
+    ├── build.gradle.kts
+    └── src/main/
+        ├── AndroidManifest.xml
+        ├── res/layout/activity_main.xml
+        └── java/com/kameralive/translator/
+            ├── TranslationOverlayView.kt
+            └── MainActivity.kt
